@@ -1,0 +1,68 @@
+{
+ "1 scale": {
+  "6": {
+   "r_noisefree": 0.999,
+   "photons_needed": 237137.37056616554,
+   "kappa": 21.0
+  },
+  "8": {
+   "r_noisefree": 0.998,
+   "photons_needed": 2548296.7479793467,
+   "kappa": 126.7
+  },
+  "10": {
+   "r_noisefree": 0.986,
+   "photons_needed": 8058421.8776148185,
+   "kappa": 256.5
+  },
+  "14": {
+   "r_noisefree": 0.562,
+   "kappa": null,
+   "note": "uv-limited: target fidelity not reached even without noise"
+  }
+ },
+ "2 scales": {
+  "6": {
+   "r_noisefree": 0.999,
+   "photons_needed": 143301.25702369626,
+   "kappa": 12.7
+  },
+  "8": {
+   "r_noisefree": 0.998,
+   "photons_needed": 365174.1272548377,
+   "kappa": 18.2
+  },
+  "10": {
+   "r_noisefree": 0.999,
+   "photons_needed": 865964.3233600653,
+   "kappa": 27.6
+  },
+  "14": {
+   "r_noisefree": 0.994,
+   "photons_needed": 14330125.702369627,
+   "kappa": 232.7
+  }
+ },
+ "4 scales": {
+  "6": {
+   "r_noisefree": 0.999,
+   "photons_needed": 254829.67479793465,
+   "kappa": 22.5
+  },
+  "8": {
+   "r_noisefree": 0.999,
+   "photons_needed": 697830.5848598663,
+   "kappa": 34.7
+  },
+  "10": {
+   "r_noisefree": 0.999,
+   "photons_needed": 865964.3233600653,
+   "kappa": 27.6
+  },
+  "14": {
+   "r_noisefree": 0.998,
+   "photons_needed": 1074607.8283213174,
+   "kappa": 17.5
+  }
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "Earth-like (reference)": {
+  "10 x 10, 2 scales": {
+   "r_noisefree": 0.999,
+   "kappa": 27.6
+  },
+  "10 x 10, 4 scales": {
+   "r_noisefree": 0.999,
+   "kappa": 27.6
+  },
+  "8 x 8, 2 scales": {
+   "r_noisefree": 0.998,
+   "kappa": 18.2
+  }
+ },
+ "Earth-like, other map 1": {
+  "10 x 10, 2 scales": {
+   "r_noisefree": 0.999,
+   "kappa": 25.7
+  },
+  "10 x 10, 4 scales": {
+   "r_noisefree": 0.999,
+   "kappa": 17.9
+  },
+  "8 x 8, 2 scales": {
+   "r_noisefree": 0.999,
+   "kappa": 22.5
+  }
+ },
+ "Earth-like, other map 2": {
+  "10 x 10, 2 scales": {
+   "r_noisefree": 0.999,
+   "kappa": 31.8
+  },
+  "10 x 10, 4 scales": {
+   "r_noisefree": 0.999,
+   "kappa": 22.2
+  },
+  "8 x 8, 2 scales": {
+   "r_noisefree": 0.998,
+   "kappa": 26.0
+  }
+ },
+ "Cloudy": {
+  "10 x 10, 2 scales": {
+   "r_noisefree": 0.997,
+   "kappa": 36.8
+  },
+  "10 x 10, 4 scales": {
+   "r_noisefree": 0.997,
+   "kappa": 29.6
+  },
+  "8 x 8, 2 scales": {
+   "r_noisefree": 0.999,
+   "kappa": 22.5
+  }
+ },
+ "Banded": {
+  "10 x 10, 2 scales": {
+   "r_noisefree": 1.0,
+   "kappa": 256.5
+  },
+  "10 x 10, 4 scales": {
+   "r_noisefree": 1.0,
+   "kappa": 222.1
+  },
+  "8 x 8, 2 scales": {
+   "r_noisefree": 1.0,
+   "kappa": 195.2
+  }
+ },
+ "Small bright spots": {
+  "10 x 10, 2 scales": {
+   "r_noisefree": 0.986,
+   "kappa": 49.0
+  },
+  "10 x 10, 4 scales": {
+   "r_noisefree": 0.985,
+   "kappa": 70.2
+  },
+  "8 x 8, 2 scales": {
+   "r_noisefree": 0.998,
+   "kappa": 16.9
+  }
+ },
+ "Pairwise combiner": {
+  "10 x 10, 2 scales": {
+   "r_noisefree": 0.999,
+   "kappa": 23.9
+  },
+  "10 x 10, 4 scales": {
+   "r_noisefree": 0.999,
+   "kappa": 22.2
+  },
+  "8 x 8, 2 scales": {
+   "r_noisefree": 0.998,
+   "kappa": 15.7
+  }
+ },
+ "Lossy combiner": {
+  "10 x 10, 2 scales": {
+   "r_noisefree": 0.999,
+   "kappa": 49.0
+  },
+  "10 x 10, 4 scales": {
+   "r_noisefree": 0.999,
+   "kappa": 49.0
+  },
+  "8 x 8, 2 scales": {
+   "r_noisefree": 0.998,
+   "kappa": 32.3
+  }
+ }
+}

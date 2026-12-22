@@ -1,0 +1,36 @@
+{
+ "230 GHz": {
+  "eta": 0.6,
+  "tsys": 100.0,
+  "sefd_space": 5859.656347330191,
+  "alma_sefd": 90.0,
+  "tau_short": 10.0,
+  "thr_short_mJy": 9.0,
+  "thr_long_mJy": 2.0,
+  "bmax_main_short_km": 22815.30984210198,
+  "bmax_main_long_km": 28329.704226820766,
+  "bmax_n1_short_km": 119036.2617983741,
+  "bmax_n1_long_km": 311230.52144377236,
+  "bmax_n2_short_km": 0.0,
+  "bmax_n2_long_km": 8566.869218390428,
+  "res_uas_300k": 0.8938149999999999,
+  "res_uas_at_n1_long": 0.8615623517773902
+ },
+ "345 GHz": {
+  "eta": 0.5581536675234305,
+  "tsys": 150.0,
+  "sefd_space": 9448.456615893847,
+  "alma_sefd": 180.0,
+  "tau_short": 5.0,
+  "thr_short_mJy": 23.0,
+  "thr_long_mJy": 3.0,
+  "bmax_main_short_km": 12536.694142129372,
+  "bmax_main_long_km": 18011.19758161557,
+  "bmax_n1_short_km": 17042.707476400647,
+  "bmax_n1_long_km": 177435.90539776,
+  "bmax_n2_short_km": 0.0,
+  "bmax_n2_long_km": 2547.2271668428457,
+  "res_uas_300k": 0.59748095,
+  "res_uas_at_n1_long": 1.0101917342951874
+ }
+}

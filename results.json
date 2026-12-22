@@ -1,0 +1,51 @@
+{
+ "N10_3h": {
+  "corr": 0.075,
+  "n_vis": 180,
+  "lambda": 31622776601683.797,
+  "chi2": 0.9,
+  "seconds": 0.3
+ },
+ "N10_3h_x100": {
+  "corr": 0.882,
+  "n_vis": 180,
+  "lambda": 31622.776601683796,
+  "chi2": 0.5,
+  "seconds": 0.3
+ },
+ "N10_noisefree": {
+  "corr": 0.981,
+  "n_vis": 180,
+  "lambda": 3162277.6601683795,
+  "chi2": 0.98,
+  "seconds": 0.7
+ },
+ "N30_rot_noisefree": {
+  "corr": 0.307,
+  "n_vis": 360,
+  "lambda": 316227766.01683795,
+  "chi2": 0.4,
+  "seconds": 8.0
+ },
+ "N30_multi_noisefree": {
+  "corr": 0.993,
+  "n_vis": 2160,
+  "lambda": 316227766.01683795,
+  "chi2": 0.96,
+  "seconds": 84.7
+ },
+ "N30_multi_12day": {
+  "corr": 0.863,
+  "n_vis": 2160,
+  "lambda": 3162277.6601683795,
+  "chi2": 0.99,
+  "seconds": 17.9
+ },
+ "N30_multi_120day": {
+  "corr": 0.94,
+  "n_vis": 2160,
+  "lambda": 3162277.6601683795,
+  "chi2": 0.88,
+  "seconds": 38.3
+ }
+}
